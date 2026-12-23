@@ -42,7 +42,7 @@ export const content = {
 					{
 						title: 'What time should I arrive?',
 						content:
-							'Please arrive between 12 and 12.30, ready to take your seats at around 12.40. The bar will be open an hour before the ceremony, if you wish to buy a drink, and there’s plenty of seats around the venue before making your way into the ceremony room.'
+							'The ceremony will start at 1pm. Please arrive between 12 and 12.30, ready to take your seats at around 12.40. The bar will be open an hour before the ceremony, if you wish to buy a drink, and there’s plenty of seats around the venue before making your way into the ceremony room.'
 					},
 					{
 						title: 'What’s the timelines of the day?',
