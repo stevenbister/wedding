@@ -11,11 +11,12 @@
 	let { form }: { form: ActionData } = $props();
 
 	$effect(() => {
-		if (!sessionStorage.getItem('guest-id')) return;
+		const guestId = localStorage.getItem('guest-id');
+		if (!guestId) return;
 
 		goto(
 			resolve(`/rsvp/[guestId]`, {
-				guestId: sessionStorage.getItem('guest-id')!
+				guestId
 			})
 		);
 	});

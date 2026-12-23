@@ -24,7 +24,7 @@
 					const { location } = result as { location: string | undefined };
 					const guestId = location?.split('/')[2];
 					if (guestId) {
-						sessionStorage.setItem('guest-id', guestId);
+						localStorage.setItem('guest-id', guestId);
 					}
 				})
 				.finally(async () => {

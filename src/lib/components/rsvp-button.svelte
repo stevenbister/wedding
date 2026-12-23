@@ -2,7 +2,7 @@
 	import { browser } from '$app/environment';
 	import { getSessionId, trackClick } from '../utils/analytics';
 
-	const storedGuestId = browser ? sessionStorage.getItem('guest-id') : null;
+	const storedGuestId = browser ? localStorage.getItem('guest-id') : null;
 </script>
 
 {#if storedGuestId}
