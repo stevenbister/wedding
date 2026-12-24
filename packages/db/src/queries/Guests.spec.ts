@@ -83,6 +83,15 @@ describe('Guests', () => {
 		});
 	});
 
+	describe('getAll', () => {
+		it('returns every guest', async () => {
+			const result = await guests.getAll();
+
+			expect(result).toHaveLength(3);
+			expect(result).toEqual(expect.arrayContaining([mockGuest, mockPartner, mockGuestPlusOne]));
+		});
+	});
+
 	describe('getPartner', () => {
 		it('returns partner when guest has a partner', async () => {
 			const result = await guests.getPartner('guest-1');
@@ -207,6 +216,28 @@ describe('Guests', () => {
 				id: 'song-1',
 				song: 'Bohemian Rhapsody'
 			});
+		});
+	});
+
+	describe('getAllSongRequests', () => {
+		it('returns all song requests with guest names', async () => {
+			await db.insert(songRequests).values({
+				id: 'song-all-1',
+				requestedBy: 'guest-1',
+				song: 'Bohemian Rhapsody'
+			});
+
+			const result = await guests.getAllSongRequests();
+
+			expect(result).toEqual([
+				{
+					id: 'song-all-1',
+					song: 'Bohemian Rhapsody',
+					requestedBy: 'guest-1',
+					firstName: 'John',
+					lastName: 'Doe'
+				}
+			]);
 		});
 	});
 });

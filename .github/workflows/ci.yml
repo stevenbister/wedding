@@ -31,10 +31,10 @@ jobs:
         run: pnpm lint
 
       - name: Generate types
-        run: pnpm --filter web gen
+        run: pnpm --filter web gen && pnpm --filter rsvp-digest gen
 
       - name: TypeCheck
-        run: pnpm --filter web check-types && pnpm --filter @wedding/db check-types
+        run: pnpm --filter web check-types && pnpm --filter @wedding/db check-types && pnpm --filter rsvp-digest check-types
 
       - name: Build
         run: pnpm build
