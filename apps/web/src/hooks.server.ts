@@ -1,6 +1,6 @@
 import { type Handle } from '@sveltejs/kit';
 import { sequence } from '@sveltejs/kit/hooks';
-import { Database } from '$lib/server/db';
+import { Database } from '@wedding/db';
 
 const setDB: Handle = async ({ event, resolve }) => {
 	Database.initialize(event.platform?.env.DB);

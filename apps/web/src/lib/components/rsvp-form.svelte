@@ -2,7 +2,7 @@
 	import { enhance } from '$app/forms';
 	import { content } from '$constants/content';
 	import { fade } from 'svelte/transition';
-	import type { TGuests } from '../server/db/schema';
+	import type { TGuests } from '@wedding/db/schema';
 	import type { ActionData } from '../../routes/rsvp/[guestId]/$types';
 	import DietaryRequirements from './rsvp-form-controls/dietary-requirements.svelte';
 	import ToggleButtons from './rsvp-form-controls/toggle-buttons.svelte';

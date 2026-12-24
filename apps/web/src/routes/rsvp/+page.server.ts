@@ -1,6 +1,6 @@
 import type { Actions, PageServerLoad } from './$types';
 import { fail, redirect } from '@sveltejs/kit';
-import { Guests } from '$lib/server/queries/Guests';
+import { Guests } from '@wedding/db';
 
 export const load: PageServerLoad = async ({ platform }) => {
 	if (platform?.env.INVITE_READY !== 'true') {

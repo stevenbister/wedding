@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { TGuests } from '../server/db/schema';
+	import type { TGuests } from '@wedding/db/schema';
 	import DietaryRequirements from './rsvp-form-controls/dietary-requirements.svelte';
 
 	let { guest, plusOne }: { guest: TGuests; plusOne: TGuests | null } = $props();

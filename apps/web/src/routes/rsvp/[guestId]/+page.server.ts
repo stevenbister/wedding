@@ -1,6 +1,6 @@
 import type { Actions, PageServerLoad } from './$types';
 import { error, fail, redirect } from '@sveltejs/kit';
-import { Guests } from '$lib/server/queries/Guests';
+import { Guests } from '@wedding/db';
 import { parseRsvpFormData } from '$/lib/utils/rsvp-helpers';
 
 export const load: PageServerLoad = async ({ params, platform }) => {

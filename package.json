@@ -8,6 +8,7 @@
 		"check-types": "turbo run check-types",
 		"dev": "turbo run dev",
 		"lint": "turbo run lint",
+		"test:unit": "turbo run test:unit",
 		"format": "prettier --write .",
 		"format:check": "prettier --check ."
 	},

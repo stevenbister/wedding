@@ -18,7 +18,7 @@
 				"binding": "DB",
 				"database_name": "wedding",
 				"database_id": "9bd4ffe4-50dd-4975-8222-b2388538b65b",
-				"migrations_dir": "./src/lib/server/db/migrations"
+				"migrations_dir": "../../packages/db/src/migrations"
 			}
 		]
 	},
@@ -27,7 +27,7 @@
 			"binding": "DB",
 			"database_name": "wedding",
 			"database_id": "9bd4ffe4-50dd-4975-8222-b2388538b65b",
-			"migrations_dir": "./src/lib/server/db/migrations"
+			"migrations_dir": "../../packages/db/src/migrations"
 		}
 	]
 }

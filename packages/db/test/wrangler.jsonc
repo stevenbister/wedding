@@ -1,0 +1,12 @@
+{
+	"name": "wedding-db-tests",
+	"compatibility_date": "2026-09-23",
+	"compatibility_flags": ["nodejs_compat"],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "wedding",
+			"database_id": "9bd4ffe4-50dd-4975-8222-b2388538b65b"
+		}
+	]
+}

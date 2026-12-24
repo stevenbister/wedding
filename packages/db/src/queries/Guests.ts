@@ -1,7 +1,7 @@
 import { eq } from 'drizzle-orm';
 import { alias } from 'drizzle-orm/sqlite-core';
-import { guests, songRequests, type GuestsInsert, type TGuests } from '../db/schema';
-import { Database } from '../db';
+import { guests, songRequests, type GuestsInsert, type TGuests } from '../schema';
+import { Database } from '../client';
 
 export class Guests {
 	readonly db = Database.getInstance();

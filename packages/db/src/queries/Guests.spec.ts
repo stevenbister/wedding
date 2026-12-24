@@ -1,8 +1,8 @@
 import { expect, it, vi, beforeEach, describe, afterEach } from 'vitest';
 import { Guests } from './Guests';
-import { Database } from '../db';
+import { Database } from '../client';
 import { eq } from 'drizzle-orm';
-import { guests as guestsTable, songRequests, type TGuests } from '../db/schema';
+import { guests as guestsTable, songRequests, type TGuests } from '../schema';
 import { env } from 'cloudflare:workers';
 
 const mockGuest: TGuests = {

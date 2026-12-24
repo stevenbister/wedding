@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
-import { Database } from '$lib/server/db';
-import { events, type EventsInsert } from '$lib/server/db/schema';
+import { Database } from '@wedding/db';
+import { events, type EventsInsert } from '@wedding/db/schema';
 import { isbot } from 'isbot';
 
 export async function POST({ request, url }) {

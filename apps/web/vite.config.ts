@@ -33,7 +33,7 @@ export default defineConfig({
 					cloudflareTest(async () => {
 						const migrations = await readD1Migrations({
 							projectPath: import.meta.dirname,
-							migrationsDir: './src/lib/server/db/migrations'
+							migrationsDir: '../../packages/db/src/migrations'
 						});
 
 						return {
