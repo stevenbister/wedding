@@ -11,6 +11,9 @@ apps/web/drizzle/
 apps/web/src/lib/server/db/migrations/
 
 .svelte-kit/
+.turbo/
+.wrangler/
+playwright-report/
 worker-configuration.d.ts
 
 .turbo/
