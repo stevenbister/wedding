@@ -6,6 +6,14 @@ bun.lock
 bun.lockb
 
 # Miscellaneous
-/static/
-/drizzle/
-/src/lib/server/db/migrations/
+apps/web/static/
+apps/web/drizzle/
+apps/web/src/lib/server/db/migrations/
+
+.svelte-kit/
+worker-configuration.d.ts
+
+.turbo/
+.wrangler/
+
+playwright-report/

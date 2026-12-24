@@ -1,0 +1,27 @@
+{
+	"$schema": "https://turborepo.dev/schema.json",
+	"ui": "stream",
+	"globalDependencies": [".gitignore", ".prettierrc"],
+	"tasks": {
+		"build": {
+			"dependsOn": ["^build"],
+			"inputs": ["$TURBO_DEFAULT$", ".env*"],
+			"outputs": [".svelte-kit/**", "dist/**"]
+		},
+		"check-types": {
+			"dependsOn": ["build", "^check-types"]
+		},
+		"dev": {
+			"cache": false,
+			"persistent": true
+		},
+		"lint": {
+			"dependsOn": ["^lint"],
+			"inputs": ["$TURBO_DEFAULT$", "eslint.config.js", "eslint.config.mjs"],
+			"outputs": []
+		},
+		"test:unit": {
+			"dependsOn": ["build", "^test:unit"]
+		}
+	}
+}
