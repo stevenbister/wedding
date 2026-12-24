@@ -13,6 +13,7 @@ packages/db/src/migrations/
 .svelte-kit/
 .turbo/
 .wrangler/
+dist/
 playwright-report/
 worker-configuration.d.ts
 

@@ -3,6 +3,14 @@ import { alias } from 'drizzle-orm/sqlite-core';
 import { guests, songRequests, type GuestsInsert, type TGuests } from '../schema';
 import { Database } from '../client';
 
+export interface TSongRequestWithGuest {
+	id: string;
+	song: string;
+	requestedBy: string;
+	firstName: string;
+	lastName: string;
+}
+
 export class Guests {
 	readonly db = Database.getInstance();
 
@@ -26,6 +34,10 @@ export class Guests {
 			.limit(1);
 
 		return result;
+	}
+
+	async getAll(): Promise<TGuests[]> {
+		return this.db.select().from(guests).orderBy(guests.lastName, guests.firstName);
 	}
 
 	async getPartner(guestId: string) {
@@ -129,5 +141,19 @@ export class Guests {
 			.limit(1);
 
 		return result;
+	}
+
+	async getAllSongRequests(): Promise<TSongRequestWithGuest[]> {
+		return this.db
+			.select({
+				id: songRequests.id,
+				song: songRequests.song,
+				requestedBy: songRequests.requestedBy,
+				firstName: guests.firstName,
+				lastName: guests.lastName
+			})
+			.from(songRequests)
+			.innerJoin(guests, eq(songRequests.requestedBy, guests.id))
+			.orderBy(guests.lastName, guests.firstName);
 	}
 }
